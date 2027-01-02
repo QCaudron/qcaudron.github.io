@@ -1,38 +1,108 @@
 ---
 title: About
+layout: default
 permalink: /about/
-weight: 2
+body_class: page-about
 ---
 
-# About Quentin
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">About</p>
+    <h1 class="page-title">A computational scientist who builds teams and the systems they run on.</h1>
+    <p class="page-lead">
+      I like hard problems in the natural world, plain speaking, and helping people grow.
+    </p>
+  </div>
+</section>
 
-I'm a passionate scientist with an interdisciplinary, technical background, combining academic curiosity with industry best practices. I greatly value mentorship and collaborative team-building, creative solutioning, transparency, and personal growth. 
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-kicker">Career</p>
+      <h2>Timeline</h2>
+    </div>
+    <ol class="timeline">
+      {% for item in site.data.timeline %}
+      <li class="timeline-entry">
+        <span class="timeline-period">{{ item.period }}</span>
+        <div class="timeline-content">
+          <h3>{{ item.role }} <span class="timeline-org">· <a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.org }}</a></span></h3>
+          <p>{{ item.summary }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
 
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-kicker">Community</p>
+      <h2>Speaking &amp; leadership outside work</h2>
+    </div>
+    <ul class="compact-list">
+      <li>
+        <strong>Lead Instructor — <a href="https://longislandcwclub.org" target="_blank" rel="noopener">Long Island CW Club</a></strong>
+        <span>Oversee the curriculum and 100+ instructors for a Morse code school with 6,000+ paying members across 60+ countries.</span>
+      </li>
+      <li>
+        <strong>Speaker — Puget Sound Python (2026) &amp; PyData Seattle (2017)</strong>
+        <span>Talk on full-stack weather models in production (PuPPy 2026); two-hour live-coded workshop for 400 attendees (PyData 2017).</span>
+      </li>
+      <li>
+        <strong>Founder — ATOM Meetup (2017) &amp; PrincetonPy (2014)</strong>
+        <span>Founded Seattle's Advanced Topics in Machine Learning meetup (Best Meetup, 2018) and Princeton's Python community (courses reaching 600+ learners).</span>
+      </li>
+    </ul>
+  </div>
+</section>
 
-## Professional
+<section class="section">
+  <div class="container">
+    <div class="personal-grid">
+      <figure class="personal-photo">
+        <img src="/assets/quentin-tardigrade.jpg" alt="Quentin Caudron sitting on a giant tardigrade sculpture at ARTIS-Micropia in Amsterdam" loading="lazy">
+        <figcaption>Making friends with a giant tardigrade at ARTIS-Micropia, Amsterdam.</figcaption>
+      </figure>
+      <div class="prose">
+        <p class="section-kicker">Personal</p>
+        <h2>Beyond the keyboard</h2>
+        <p>
+          Born in France, I've lived in the USA, the UK, Poland, Russia, and Canada before
+          settling back in Brittany. I love big natural landscapes, different cultures,
+          cooking, baking bread, and growing more of my own food.
+        </p>
+        <p>
+          I'm also a licensed SCUBA diver,
+          <a href="https://www.qrz.com/db/F4WGU" target="_blank" rel="noopener">amateur radio operator</a> (<code>F4WGU</code>),
+          <a href="https://imgur.com/a/wZJT3eN" target="_blank" rel="noopener">photographer</a>,
+          and avid reader of science fiction and fantasy.
+        </p>
+        <p class="contact-line">
+          Get in touch by <a href="mailto:{{ site.author.email }}">email</a>
+          or <a href="{{ site.author.calendly }}" target="_blank" rel="noopener">schedule a short chat</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
-Currently, I'm the Head of Data Science with [Arable Labs](https://arable.com). We work to reduce irrigation water and energy consumption by providing real-time metrics around crop health and soil water usage. My team is developing cutting-edge systems for geospatial sensor fusion across thousands of hardware devices, alongside satellite imagery and third-party datasets, for robust, accurate measurement of weather processes. 
-
-I was previously Senior Manager, Agronomic Data Science with [Sound Agriculture](https://sound.ag). I worked to understand how [SOURCE](https://www.sound.ag/source), a foliar-applied biochemical, can be used to improve crop yields and reduce the need for traditional fertilisers.
-
-Before that, I was a Staff Data Scientist with [Granular](https://granular.ag/). I developed models, informed by remote sensing, that help farmers better manage their operations and adopt more environmentally-friendly practices that sequester carbon (and get paid for it).
-
-Prior to joining Granular, I spent five years at [CBRE](https://cbre.com/), where I led a team of data scientists working to forecast revenue scenarios under COVID-19, building a lease abstraction engine, analysing digital user behaviours using unsupervised learning, and bringing modern computational methods to engineers and stakeholders alike.
-
-
-## Academic
-
-I attended the [University of Warwick](https://warwick.ac.uk/) in the UK, where I graduated with a Bachelors of Chemistry with a minor in Management, with Honours.
-
-After my undergraduate, I joined the [Centre for Complexity Science](https://warwick.ac.uk/fac/cross_fac/complexity/), and earned a Masters in Complexity Science and then a PhD in Computer Science in the field of mathematical neuroscience, under [Dr. Yulia Timofeeva](https://www.dcs.warwick.ac.uk/~yulia/). I developed algorithms to compute the [filtration properties of dendritic trees](http://wrap.warwick.ac.uk/57056/) as a function of their morphologies. 
-
-I then worked as a postdoctoral researcher at [Princeton University](https://www.princeton.edu/)'s [Department of Ecology and Evolutionary Biology](https://eeb.princeton.edu/) in [Bryan Grenfell](https://eeb.princeton.edu/people/bryan-grenfell)'s group, studying the predictability of epidemics in small populations. During my postdoc, I also created and delivered courses in scientific computing for the [Princeton Institute for Computational Science and Engineering](https://researchcomputing.princeton.edu/about/about-picscie).
-
-I've also collaborated widely, on things like building image processing algorithms for automated histology, analysing antibiotic consumption, studying malaria transmission dynamics, building remote-sensing hardware for mouse field studies, and evaluating novel deep learning architectures with stochastic outcomes.
-
-
-## Personal
-
-I was born in France, and have also lived in the USA, the UK, Poland, Russia, and Canada. I've really enjoyed seeing some beautiful places, experiencing the diverse cultures, and sampling so much great food ! I love traveling, especially into big, natural places and landscapes.
-
-Cooking and baking bread are among my favourite things. I also love gardening and am trying to grow more of my own food. I'm a licensed SCUBA diver and amateur radio operator. I read a lot of fantasy and science fiction. There's nothing better than a quiet evening with a handful of good friends, some home-cooked food, and excellent conversation.
+<section class="section section-alt">
+  <div class="container">
+    <div class="speaker-bio">
+      <p class="section-kicker">Short bio</p>
+      <h2>For talks &amp; introductions</h2>
+      <blockquote class="bio-quote">
+        Quentin Caudron, PhD is Head of Data Science at Arable Labs, where he leads
+        statistical science, AI infrastructure, and production model platforms for weather and irrigation.
+        Previously he led agronomic data science at Sound Agriculture, served as technical lead for data
+        science on Corteva Agriscience's Carbon portfolio, and built CBRE Build's data science team from
+        one to six. He holds a PhD in Computer Science and Complexity Science from the University of
+        Warwick, completed postdoctoral research at Princeton University, and has co-authored ten
+        peer-reviewed papers in journals including <em>Nature Ecology &amp; Evolution</em>,
+        <em>Science Advances</em>, and <em>The Lancet Infectious Diseases</em>.
+      </blockquote>
+    </div>
+  </div>
+</section>

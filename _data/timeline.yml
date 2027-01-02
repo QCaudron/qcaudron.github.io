@@ -1,39 +1,69 @@
-- title: Head of Data Science, Arable Labs
-  from: 2025
-  to: present
-  description: Head of Data Science. My team is developing cutting-edge systems for geospatial sensor fusion across thousands of hardware devices, alongside satellite imagery and third-party datasets, for robust, accurate measurement of weather processes.
+- role: Head of Data Science
+  org: Arable Labs
+  url: https://arable.com
+  period: "2025 – present"
+  summary: >-
+    Report to the CEO and sit on the executive team, owning data science and AI
+    strategy end to end across Arable's weather and irrigation products. Created
+    the statistical framework behind our patent-pending spatial weather system
+    (co-inventor), architected the production model platform, lead internal AI
+    infrastructure and knowledge systems, founded the staff learning programme,
+    and co-launched the company's AI forum.
 
-- title: Sr. Manager, Data Science, Sound Agriculture
-  from: 2023
-  to: 2025
-  description: Senior Manager, Data Science. I lead data organization, tooling, and infrastructure for the Agronomy business within Sound. My team built tools for consumption, alignment, and analysis of satellite imagery, remote sensing, and harvest monitor data. We changed the way analysis is done at Sound, from one point per field to thousands.
+- role: Sr. Manager, Data Science
+  org: Sound Agriculture
+  url: https://sound.ag
+  period: "2023 – 2025"
+  summary: >-
+    Reported to the Co-Founder and Chief Product Officer, leading data science
+    for the Agronomy business and setting data governance and policy across
+    R&D, Product, and Agronomy. Replaced up to four hours of manual field-trial
+    analysis per field with automated serverless pipelines running in minutes,
+    built Bayesian product-lift models that helped shift the commercial pitch
+    toward nitrogen value, and cut monthly AWS costs by 83% across teams.
 
-- title: Staff Data Scientist, Granular (Corteva Agriscience)
-  from: 2021
-  to: 2022
-  description: Data science lead, Carbon portfolio. Large-scale spatial modeling of crop yield and field management from satellite imagery and remote sensing; detection of crop rotation patterns; educational talks to fellow data and research scientists.
+- role: Staff Data Scientist
+  org: Corteva Agriscience (Granular)
+  url: https://granular.ag/
+  period: "2021 – 2022"
+  summary: >-
+    Technical lead for data science on the Carbon portfolio. Built validated
+    satellite and remote-sensing models to identify farming practices, backfill
+    field history for carbon credit eligibility, and model crop yields across
+    millions of acres — cutting corn yield prediction error (RMSE) by 21% and
+    training and prediction time by 47%.
 
-- title: Principal Data Scientist, CBRE
-  from: 2019
-  to: 2021
-  description: Head, CBRE Build Data Science. Natural language processing for lease abstraction; economic and epidemiological modeling for corporate response to the COVID pandemic; forming a multinational community of data practitioners within the company.
+- role: Principal, Senior & Data Scientist
+  org: CBRE Group
+  url: https://cbre.com/
+  period: "2016 – 2021"
+  summary: >-
+    Built CBRE Build's data science function from the ground up — joining as
+    its sole data scientist, securing funding, and growing the team to six
+    (five with PhDs). Led COVID-19 financial-impact forecasting for the C-suite
+    (2020 Technical Excellence Award), won the 2020 Ambassador Award (one of 12
+    from 800+ nominees), directed production NLP for lease documents, and
+    founded the multinational Data Science Round Table.
 
-- title: Senior Data Scientist, CBRE
-  from: 2018
-  to: 2019
-  description: Subject matter expert, data and product analytics. Bespoke user behavior understanding; product valuation via productivity gain estimates; education and outreach to engineers and product managers.
+- role: Postdoctoral Researcher
+  org: Princeton University
+  url: https://eeb.princeton.edu/
+  period: "2013 – 2016"
+  summary: >-
+    Department of Ecology & Evolutionary Biology (Bryan Grenfell's group).
+    Developed statistical methods for epidemic forecasting, computer vision for
+    automated histology, and sensors for field ecology. Ran the statistical
+    analysis behind a Lancet Infectious Diseases study on global antibiotic
+    consumption (3,000+ citations), founded PrincetonPy (600+ learners), and
+    taught scientific computing for PICSCIE.
 
-- title: Data Scientist, CBRE
-  from: 2016
-  to: 2018
-  description: Product analytics for CBRE Build, a commercial real estate platform. Product instrumentation and usage analytics; pipelines for automated data collection and processing; data visualization and dashboarding.
-
-- title: Postdoctoral Researcher, Princeton University
-  from: 2013
-  to: 2016
-  description: Statistical and theoretical epidemiology. Study of small-population epidemic dynamics; computer vision algorithms for histological image processing; development and delivery of scientific computing courses for the Princeton Institute for Computational Science and Engineering.
-
-- title: PhD, University of Warwick
-  from: 2009
-  to: 2013
-  description: Mathematical and computational neuroscience. Derivation of new algorithms for solving the path integral on branching dendritic structures, in the time and Laplace domains; development and delivery of scientific computing courses to Masters students.
+- role: PhD, Computer Science & Complexity Science
+  org: University of Warwick
+  url: https://warwick.ac.uk/
+  period: "2009 – 2013"
+  summary: >-
+    Mathematical and computational neuroscience under Dr. Yulia Timofeeva at
+    the Centre for Complexity Science. Derived algorithms for solving the path
+    integral on branching dendritic morphologies in the time and Laplace
+    domains, following an MSc in Complexity Science (Distinction) and BSc
+    (Honours) in Chemistry with Management.

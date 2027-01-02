@@ -1,31 +1,24 @@
-# remote_theme: jekyll/minima
-remote_theme: YoussefRaafatNasry/portfolYOU
+title: Quentin Caudron, PhD
+description: Data science and AI executive, computational scientist, and Head of Data Science at Arable Labs.
+url: "https://quentincaudron.com"
+baseurl: ""
 
-name: Quentin Caudron
-title: Quentin Caudron
-# description: Science, 
-
-author: 
+author:
   name: Quentin Caudron, PhD
   email: quentincaudron@gmail.com
   github: qcaudron
   linkedin: qcaudron
-  image: assets/quentin.jpg
-
-navbar-links:
-  Home: /
-  About: /about
-  Publications: /publications
+  scholar: GP80fmAAAAAJ
+  calendly: "https://calendly.com/quentincaudron?hide_landing_page_details=1"
 
 analytics:
   enabled: true
-  google:
-    tracking_id: G-47E4JD6JKN
+  google_id: G-47E4JD6JKN
 
-nav_exclude:
-  - index.md
-  - README.md
-  - CNAME
+markdown: kramdown
+permalink: pretty
 
 exclude:
   - README.md
+  - .claude
+  - sophieday/.claude

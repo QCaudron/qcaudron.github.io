@@ -1,21 +1,75 @@
 ---
-title: Quentin Caudron
+title: Quentin Caudron, PhD
 layout: default
 permalink: /
+body_class: page-home
 ---
 
-{% include landing.html %}
+<section class="home-stage">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container home-inner">
+    <div class="home-header">
+      <div class="home-header-text">
+        <p class="eyebrow">Head of Data Science, Arable Labs · Brittany, France</p>
+        <h1 class="home-title">Building teams, science, and AI for living systems, from research to the real world.</h1>
+      </div>
+      <img class="home-portrait" src="/assets/quentin-portrait.jpg" alt="Quentin Caudron">
+    </div>
 
+    <div class="home-bio">
+      <p>
+        I'm <strong>Quentin Caudron, PhD</strong> — Head of Data Science at
+        <a href="https://arable.com" target="_blank" rel="noopener">Arable Labs</a>.
+        I lead data science and AI strategy end to end, from patent-pending spatial weather science
+        to production model platforms and internal AI infrastructure.
+      </p>
+      <p>
+        Since 2013, I've built and led scientific and data science teams across academia, enterprise,
+        and agtech, with a PhD from Warwick and 10 peer-reviewed papers across epidemiology, ecology,
+        and biology (including <em>Nature Ecology &amp; Evolution</em>, <em>Science Advances</em>, and
+        <em>The Lancet Infectious Diseases</em>). I care most about agriculture and food, where they
+        meet climate and conservation.
+      </p>
+      <p>
+        Originally from France and back in Brittany after years in the US and UK. Outside of work&nbsp;:
+        Lead Instructor at the
+        <a href="https://longislandcwclub.org" target="_blank" rel="noopener">Long Island CW Club</a>
+        (6,000+ members, 100+ instructors),
+        <a href="https://www.qrz.com/db/F4WGU" target="_blank" rel="noopener">amateur radio operator</a> (<code>F4WGU</code>),
+        <a href="https://imgur.com/a/wZJT3eN" target="_blank" rel="noopener">photographer</a>,
+        bread baker, gardener, and reader of science fiction and fantasy.
+      </p>
+    </div>
 
-With a background in computer science, applied mathematics, and statistics, I specialise in using machine learning, data science, and modeling techniques to solve complex problems in biology. Over the past 16 years, I've worked across academia, industry, and startups, building systems that help make sense of biological data and improve decision-making. My work has focused on applications in agriculture tech and the biomedical fields, aiming to enhance human well-being.
+    <div class="glance-block">
+      <div class="glance-head">
+        <span class="section-kicker">Experience</span>
+        <a class="section-more" href="/about/">Full story &rarr;</a>
+      </div>
+      <ol class="glance-list">
+        {% for item in site.data.timeline limit:5 %}
+        <li class="glance-row">
+          <span class="glance-period">{{ item.period }}</span>
+          <span class="glance-role"><strong>{{ item.role }}</strong></span>
+          <span class="glance-org"><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.org }}</a></span>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
 
-Originally from France, I've lived in several countries. Outside of work, I'm an avid reader, especially of fantasy and science fiction. I also love cooking and bread baking. As a [photographer](https://imgur.com/a/wZJT3eN) and [amateur radio operator](https://www.qrz.com/db/K7DRQ), I'm always exploring new ways to learn and create. I recently moved from the Seattle area to northwestern France.
-
-
-You can [contact me here](mailto:quentincaudron@gmail.com).
-
-<!-- Calendly badge widget begin -->
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-<script type="text/javascript">window.onload = function() { Calendly.initBadgeWidget({ url: 'https://calendly.com/quentincaudron?hide_landing_page_details=1', text: 'Schedule time with me', color: '#0069ff', textColor: '#ffffff', branding: false }); }</script>
-<!-- Calendly badge widget end -->
+    <div class="open-block">
+      <p>
+        Always happy to connect with people working on agriculture, climate, or conservation —
+        whether for informal technical advice, speaking, or advisory conversations.
+        Reach me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.
+      </p>
+      <ul class="quiet-links" aria-label="Links">
+        <li><a href="/publications/">Publications (10 papers)</a></li>
+        <li><a href="/resume/">Resume (PDF)</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?user={{ site.author.scholar }}" target="_blank" rel="noopener">Google Scholar</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
