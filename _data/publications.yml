@@ -1,0 +1,94 @@
+- year: 2023
+  title: "Spatiotemporal-social association predicts immunological similarity in rewilded mice"
+  authors: "AE Downie, O Oyesola, RS Barre, <strong>Q Caudron</strong>, YH Chen, EJ Dennis, R Garnier, K Kiwanuka, A Menezes, DJ Navarrete, O Mondragón-Palomino, JB Saunders, CK Tokita, K Zaldana, K Cadwell, P Loke, AL Graham"
+  venue: "Science Advances"
+  details: "vol. 9, no. 51, eadh8310, Dec. 2023"
+  doi: "10.1126/sciadv.adh8310"
+  url: "https://www.science.org/doi/full/10.1126/sciadv.adh8310"
+  featured: true
+
+- year: 2020
+  title: "A competing-risks model explains hierarchical spatial coupling of measles epidemics en route to national elimination"
+  authors: "MSY Lau, AD Becker, HM Korevaar, <strong>Q Caudron</strong>, DJ Shaw, CJE Metcalf, ON Bjørnstad, BT Grenfell"
+  venue: "Nature Ecology & Evolution"
+  details: "vol. 4, no. 7, pp. 934–939, Apr. 2020"
+  doi: "10.1038/s41559-020-1186-6"
+  url: "https://www.nature.com/articles/s41559-020-1186-6"
+  featured: true
+
+- year: 2020
+  title: "The use of mixture density networks in the emulation of complex epidemiological individual-based models"
+  authors: "CN Davis, TD Hollingsworth, <strong>Q Caudron</strong>, MA Irvine"
+  venue: "PLOS Computational Biology"
+  details: "vol. 16, no. 3, e1006869, Mar. 2020"
+  doi: "10.1371/journal.pcbi.1006869"
+  url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006869"
+
+- year: 2018
+  title: "Timing malaria transmission with mosquito fluctuations"
+  authors: "R Pigeault, <strong>Q Caudron</strong>, A Nicot, A Rivero, S Gandon"
+  venue: "Evolution Letters"
+  details: "vol. 2, no. 4, pp. 378–389, Aug. 2018"
+  doi: "10.1002/evl3.61"
+  url: "https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.61"
+
+- year: 2018
+  title: "Feeding immunity: physiological and behavioral responses to infection and resource limitation"
+  authors: "SA Budischak, CB Hansen, <strong>Q Caudron</strong>, R Garnier, TR Kartzinel, I Pelczer, CE Cressler, A van Leeuwen, AL Graham"
+  venue: "Frontiers in Immunology"
+  details: "vol. 8, 1914, Jan. 2018"
+  doi: "10.3389/fimmu.2017.01914"
+  url: "https://www.frontiersin.org/articles/10.3389/fimmu.2017.01914/full"
+
+- year: 2017
+  title: "Robust extraction of quantitative structural information from high-variance histological images of livers from necropsied Soay sheep"
+  authors: "<strong>Q Caudron</strong>, R Garnier, JG Pilkington, KA Watt, CB Hansen, BT Grenfell, T Aboellail, AL Graham"
+  venue: "Royal Society Open Science"
+  details: "vol. 4, no. 7, 170111, Jul. 2017"
+  doi: "10.1098/rsos.170111"
+  url: "https://royalsocietypublishing.org/doi/full/10.1098/rsos.170111"
+  badge: "First author"
+
+- year: 2015
+  title: "Predictability in a highly stochastic system: final size of measles epidemics in small populations"
+  authors: "<strong>Q Caudron</strong>, AS Mahmud, CJE Metcalf, M Gottfreðsson, C Viboud, AD Cliff, BT Grenfell"
+  venue: "Journal of the Royal Society Interface"
+  details: "vol. 12, no. 102, 20141125, Jan. 2015"
+  doi: "10.1098/rsif.2014.1125"
+  url: "https://royalsocietypublishing.org/doi/full/10.1098/rsif.2014.1125"
+  badge: "First author"
+
+- year: 2014
+  title: "Global antibiotic consumption 2000 to 2010: an analysis of national pharmaceutical sales data"
+  authors: "TP van Boeckel, S Gandra, A Ashok, <strong>Q Caudron</strong>, BT Grenfell, SA Levin, R Laxminarayan"
+  venue: "The Lancet Infectious Diseases"
+  details: "vol. 14, no. 8, pp. 742–750, Aug. 2014"
+  doi: "10.1016/S1473-3099(14)70780-7"
+  url: "https://www.sciencedirect.com/science/article/pii/S1473309914707807"
+  badge: "3,000+ citations"
+  featured: true
+
+- year: 2013
+  title: "Quantitative assessment of ommatidial distortion in Drosophila melanogaster"
+  authors: "<strong>Q Caudron</strong>, C Lyn-Adams, JAD Aston, BG Frenguelli, KG Moffat"
+  venue: "Drosophila Information Service"
+  details: "vol. 96, pp. 136–144, Dec. 2013"
+  url: "https://www.ou.edu/journals/dis/DIS96/DIS96.html"
+  badge: "First author"
+
+- year: 2012
+  title: "Computational convergence of the path integral for real dendritic morphologies"
+  authors: "<strong>Q Caudron</strong>, SR Donnelly, SPC Brand, Y Timofeeva"
+  venue: "Journal of Mathematical Neuroscience"
+  details: "vol. 2, 11, Nov. 2012"
+  doi: "10.1186/2190-8567-2-11"
+  url: "https://mathematical-neuroscience.springeropen.com/articles/10.1186/2190-8567-2-11"
+  badge: "First author"
+
+- year: 2012
+  title: "Neuronal computation on complex dendritic morphologies"
+  authors: "<strong>Q Caudron</strong>"
+  venue: "PhD Thesis, University of Warwick"
+  details: "Dec. 2012"
+  url: "https://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.582320"
+  is_thesis: true

@@ -1,0 +1,69 @@
+- role: Head of Data Science
+  org: Arable Labs
+  url: https://arable.com
+  period: "2025 – present"
+  summary: >-
+    Report to the CEO and sit on the executive team, owning data science and AI
+    strategy end to end across Arable's weather and irrigation products. Created
+    the statistical framework behind our patent-pending spatial weather system
+    (co-inventor), architected the production model platform, lead internal AI
+    infrastructure and knowledge systems, founded the staff learning programme,
+    and co-launched the company's AI forum.
+
+- role: Sr. Manager, Data Science
+  org: Sound Agriculture
+  url: https://sound.ag
+  period: "2023 – 2025"
+  summary: >-
+    Reported to the Co-Founder and Chief Product Officer, leading data science
+    for the Agronomy business and setting data governance and policy across
+    R&D, Product, and Agronomy. Replaced up to four hours of manual field-trial
+    analysis per field with automated serverless pipelines running in minutes,
+    built Bayesian product-lift models that helped shift the commercial pitch
+    toward nitrogen value, and cut monthly AWS costs by 83% across teams.
+
+- role: Staff Data Scientist
+  org: Corteva Agriscience (Granular)
+  url: https://granular.ag/
+  period: "2021 – 2022"
+  summary: >-
+    Technical lead for data science on the Carbon portfolio. Built validated
+    satellite and remote-sensing models to identify farming practices, backfill
+    field history for carbon credit eligibility, and model crop yields across
+    millions of acres – cutting corn yield prediction error (RMSE) by 21% and
+    training and prediction time by 47%.
+
+- role: Principal, Senior & Data Scientist
+  org: CBRE Group
+  url: https://cbre.com/
+  period: "2016 – 2021"
+  summary: >-
+    Built CBRE Build's data science function from the ground up – joining as
+    its sole data scientist, securing funding, and growing the team to six
+    (five with PhDs). Led COVID-19 financial-impact forecasting for the C-suite
+    (2020 Technical Excellence Award), won the 2020 Ambassador Award (one of 12
+    from 800+ nominees), directed production NLP for lease documents, and
+    founded the multinational Data Science Round Table.
+
+- role: Postdoctoral Researcher
+  org: Princeton University
+  url: https://eeb.princeton.edu/
+  period: "2013 – 2016"
+  summary: >-
+    Department of Ecology & Evolutionary Biology (Bryan Grenfell's group).
+    Developed statistical methods for epidemic forecasting, computer vision for
+    automated histology, and sensors for field ecology. Ran the statistical
+    analysis behind a Lancet Infectious Diseases study on global antibiotic
+    consumption (3,000+ citations), founded PrincetonPy (600+ learners), and
+    taught scientific computing for PICSCIE.
+
+- role: PhD, Computer Science & Complexity Science
+  org: University of Warwick
+  url: https://warwick.ac.uk/
+  period: "2009 – 2013"
+  summary: >-
+    Mathematical and computational neuroscience under Dr. Yulia Timofeeva at
+    the Centre for Complexity Science. Derived algorithms for solving the path
+    integral on branching dendritic morphologies in the time and Laplace
+    domains, following an MSc in Complexity Science (Distinction) and BSc
+    (Honours) in Chemistry with Management.
